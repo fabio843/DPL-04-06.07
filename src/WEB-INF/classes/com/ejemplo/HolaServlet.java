@@ -12,7 +12,7 @@ public class HolaServlet extends HttpServlet {
     protected void doGet(HttpServletRequest request, HttpServletResponse response)
     throws ServletException, IOException {
 
-        request.setAttribute("mensaje", "¡Hola desde el Servlet de fabio! Ivan, ¿Quien fuma?");
+        request.setAttribute("mensaje", "¡Hola desde el Servlet de fabio! estoy en github");
         request.getRequestDispatcher("/hola.jsp").forward(request, response);
     }
 }
